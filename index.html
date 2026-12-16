@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Ayane Basilio Alecrim | Cirurgiã-dentista · CROSP 169559</title>
+<meta name="description" content="Odontologia e harmonização facial: clínica geral, implantes, próteses, botox e preenchimento labial. Agende sua avaliação pelo WhatsApp.">
+<link rel="icon" href="img/logo-marca.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--caramelo:#976436;--caramelo2:#a67243;--ouro:#debc80;--creme:#f8f2ea;--areia:#efe4d6;--cafe:#33200f;--texto:#6a5747}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:"Jost",system-ui,"Segoe UI",sans-serif;font-weight:300;line-height:1.65;color:var(--cafe);background:var(--creme);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.12}
+.wrap{width:min(1100px,100% - 40px);margin-inline:auto}
+.kicker{font-size:.75rem;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--caramelo);margin-bottom:14px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(51,32,15,.96);color:var(--creme);backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.35rem;color:var(--ouro)}
+.brand img{height:44px;width:auto}
+nav ul{display:flex;align-items:center;gap:30px;list-style:none;font-size:.9rem;letter-spacing:.04em}
+nav a:hover{color:var(--ouro)}
+.menu-btn{display:none;background:none;border:1px solid rgba(222,188,128,.5);color:var(--ouro);border-radius:999px;padding:8px 18px;font:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:13px 30px;font-weight:500;letter-spacing:.04em;border:1px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-ouro{background:var(--ouro);color:var(--cafe)}
+nav a.btn-ouro:hover{color:var(--cafe)}
+.btn-linha{border-color:currentColor}
+
+.hero{background:linear-gradient(170deg,var(--caramelo2),var(--caramelo) 70%);color:var(--creme)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:44px 0 56px}
+.hero .kicker{color:var(--areia)}
+h1{font-size:clamp(2.7rem,6vw,4.6rem)}
+h1 em{font-style:normal;display:block;color:#ffe6bd}
+.hero p{max-width:46ch;margin:22px 0 34px;font-size:1.1rem}
+.cro{display:inline-block;margin-top:28px;border:1px solid rgba(255,230,189,.6);border-radius:999px;padding:6px 18px;font-size:.82rem;letter-spacing:.1em}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.selo{justify-self:center;width:min(380px,100%);border-radius:200px 200px 24px 24px;border:6px solid rgba(255,230,189,.75);box-shadow:0 30px 70px rgba(51,32,15,.35)}
+
+section{padding:92px 0}
+h2{font-size:clamp(2.1rem,4.4vw,3.1rem);max-width:20ch}
+.lead{color:var(--texto);max-width:56ch;margin-top:14px;font-size:1.06rem}
+
+.sobre{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.retrato{width:220px;height:220px;border-radius:50%;object-fit:cover;border:8px solid #fff;box-shadow:0 24px 60px rgba(51,32,15,.18)}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#fff;border:1px solid var(--areia);border-radius:6px 40px 6px 40px;padding:34px 30px;display:flex;flex-direction:column}
+.card h3{font-size:1.75rem;margin-bottom:10px}
+.card p{color:var(--texto);font-size:.98rem;margin-bottom:22px}
+.card a{margin-top:auto;font-weight:500;color:var(--caramelo);border-bottom:1px solid var(--ouro);align-self:flex-start}
+
+.harmonia{background:var(--cafe);color:var(--creme)}
+.harmonia .kicker{color:var(--ouro)}
+.harmonia .lead{color:#d9c7b4}
+.harmonia .card{background:rgba(255,255,255,.04);border-color:rgba(222,188,128,.35)}
+.harmonia .card h3{color:var(--ouro)}
+.harmonia .card p{color:#d9c7b4}
+.harmonia .card a{color:var(--ouro)}
+.aviso{margin-top:28px;font-size:.82rem;color:#bfa992}
+
+.passos{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px;counter-reset:p}
+.passos li{counter-increment:p;border-top:1px solid var(--caramelo);padding-top:20px}
+.passos li::before{content:counter(p,decimal-leading-zero);font-family:"Cormorant Garamond",Georgia,serif;font-size:2.2rem;color:var(--caramelo)}
+.passos h3{font-size:1.6rem;margin:4px 0 6px}
+.passos p{color:var(--texto)}
+
+.contato{background:var(--areia);text-align:center}
+.contato h2,.contato .lead{margin-inline:auto}
+.contato .actions{justify-content:center;margin-top:32px}
+.btn-cafe{background:var(--cafe);color:var(--creme)}
+.fone{font-family:"Cormorant Garamond",Georgia,serif;font-size:2.1rem;margin-top:26px}
+
+footer{background:var(--cafe);color:#d9c7b4;text-align:center;padding:48px 0;font-size:.88rem}
+footer img{width:230px;margin:0 auto 20px}
+
+.float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:36px;padding:56px 0 72px;text-align:center}
+  .hero p{margin-inline:auto}
+  .hero .actions{justify-content:center}
+  .selo{order:-1;width:min(270px,74%)}
+  .cards,.passos{grid-template-columns:1fr}
+  .sobre{grid-template-columns:1fr;gap:28px;text-align:center;justify-items:center}
+  section{padding:68px 0}
+}
+@media (max-width:760px){
+  .menu-btn{display:block}
+  nav ul{display:none;position:absolute;left:0;right:0;top:76px;flex-direction:column;align-items:stretch;gap:0;background:var(--cafe);padding:8px 20px 22px}
+  nav ul.open{display:flex}
+  nav li a{display:block;padding:13px 0}
+  nav li a.btn{margin-top:10px;text-align:center}
+}
+.casos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.caso{background:#fff;border:1px solid var(--areia);border-radius:6px 32px 6px 32px;overflow:hidden}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--areia)}
+.foto{position:relative;aspect-ratio:1/2;background:var(--areia)}
+.par.vertical{grid-template-columns:1fr}.par.vertical .foto{aspect-ratio:2/1}
+.foto img{width:100%;height:100%;object-fit:cover}
+.foto b{position:absolute;left:8px;bottom:8px;background:rgba(51,32,15,.82);color:var(--creme);font-weight:400;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:3px 12px}
+.foto.vazia img{display:none}.foto.vazia::before{content:attr(data-arquivo);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:10px;font-size:.78rem;color:var(--texto);border:2px dashed var(--caramelo)}
+.caso figcaption{padding:20px 24px}.caso h3{font-size:1.45rem}.caso small{color:var(--texto);font-size:.8rem}
+.nota{margin-top:28px;font-size:.82rem;color:var(--texto);max-width:80ch}
+@media (max-width:900px){.casos{grid-template-columns:1fr}}
+@media (min-width:901px){#odontologia .cards{grid-template-columns:repeat(4,1fr)}#odontologia .card{padding:30px 22px}#harmonizacao .cards{grid-template-columns:repeat(4,1fr)}#harmonizacao .card{padding:30px 22px}}
+@media (min-width:761px) and (max-width:900px){nav ul{gap:16px}}
+.local{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+.endereco{font-style:normal;margin-top:22px;font-size:1.15rem}.ref{margin-top:16px;border-left:3px solid var(--ouro);padding-left:14px;color:var(--texto)}
+.local .actions{margin-top:28px}.mapa{width:100%;height:400px;border:0;border-radius:6px 40px 6px 40px;box-shadow:0 24px 60px rgba(51,32,15,.16)}
+.qr{width:190px;margin:30px auto 0;border-radius:18px;background:#fff;box-shadow:0 14px 34px rgba(51,32,15,.14)}.qr-txt{font-size:.85rem;color:var(--texto);margin-top:10px}
+@media (max-width:900px){.local{grid-template-columns:1fr;gap:32px}.mapa{height:320px}}
+@media (max-width:760px){.qr,.qr-txt{display:none}}
+.retrato.marca{display:grid;place-items:center;background:var(--caramelo)}.retrato.marca img{width:56%}
+.mapa-box{position:relative}.mapa{display:block}
+.ref-foto{position:absolute;right:14px;top:14px;width:240px;background:#fff;padding:6px 6px 8px;border-radius:14px;box-shadow:0 14px 34px rgba(51,32,15,.3)}
+.ref-foto[hidden]{display:none}.ref-foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:9px}.ref-foto figcaption{font-size:.75rem;text-align:center;margin-top:5px;color:var(--cafe)}
+@media (max-width:900px){.ref-foto{position:static;width:100%;margin-top:14px}.ref-foto img{aspect-ratio:16/9}}
+.logo-topo{width:230px;margin-bottom:22px}
+@media (max-width:900px){.logo-topo{width:260px;margin:0 auto 28px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inicio"><img src="img/logo-marca.png" alt=""><span>Dra. Ayane Basilio</span></a>
+    <nav aria-label="Principal">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#odontologia">Odontologia</a></li>
+        <li><a href="#harmonizacao">Harmonização</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+        <li><a class="btn btn-ouro" href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <img class="logo-topo" src="img/logo-completo.png" alt="Logo da Dra. Ayane Basilio Alecrim, cirurgiã-dentista">
+        <div class="kicker">Odontologia &amp; Harmonização Facial</div>
+        <h1>Seu sorriso, <em>com naturalidade.</em></h1>
+        <p>Cuidado com a saúde dos dentes e com a harmonia do rosto, com atendimento próximo e um plano feito para você.</p>
+        <div class="actions">
+          <a class="btn btn-ouro" href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+          <a class="btn btn-linha" href="#odontologia">Ver tratamentos</a>
+        </div>
+        <span class="cro">Cirurgiã-dentista · CROSP 169559</span>
+      </div>
+      <img class="selo" src="img/dra-foto.jpg" width="509" height="679" alt="Dra. Ayane Basilio Alecrim no consultório">
+    </div>
+  </div>
+
+  <section id="sobre">
+    <div class="wrap sobre">
+      <div class="retrato marca"><img src="img/logo-marca.png" alt=""></div>
+      <div>
+        <div class="kicker">Sobre</div>
+        <h2>Dra. Ayane Basilio Alecrim</h2>
+        <p class="lead">Cirurgiã-dentista, com atuação em odontologia e harmonização facial. Cada atendimento começa ouvindo o que você sente e o que deseja, para então indicar o tratamento adequado ao seu caso.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="odontologia" style="padding-top:0">
+    <div class="wrap">
+      <div class="kicker">Odontologia</div>
+      <h2>Saúde que aparece no sorriso</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Clínica geral</h3>
+          <p>Avaliação, prevenção e tratamento do dia a dia, como limpeza e restaurações.</p>
+          <a href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20cl%C3%ADnica%20geral." target="_blank" rel="noopener">Tirar uma dúvida</a>
+        </article>
+        <article class="card">
+          <h3>Implantes</h3>
+          <p>Reposição de dentes perdidos com implantes, após avaliação e planejamento do caso.</p>
+          <a href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20implantes." target="_blank" rel="noopener">Tirar uma dúvida</a>
+        </article>
+        <article class="card">
+          <h3>Próteses</h3>
+          <p>Próteses para devolver função e estética, escolhidas conforme a sua necessidade.</p>
+          <a href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20pr%C3%B3teses." target="_blank" rel="noopener">Tirar uma dúvida</a>
+        </article>
+        <article class="card">
+          <h3>Lentes em resina</h3>
+          <p>Ajuste de forma, cor e alinhamento dos dentes com resina, após avaliação.</p>
+          <a href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20lentes%20em%20resina." target="_blank" rel="noopener">Tirar uma dúvida</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="harmonia" id="harmonizacao">
+    <div class="wrap">
+      <div class="kicker">Harmonização facial</div>
+      <h2>Realçar, sem mudar quem você é</h2>
+      <p class="lead">Procedimentos planejados a partir da sua face, respeitando as suas proporções.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Botox</h3>
+          <p>Toxina botulínica para suavizar linhas de expressão, com indicação feita na avaliação.</p>
+          <a href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20botox." target="_blank" rel="noopener">Tirar uma dúvida</a>
+        </article>
+        <article class="card">
+          <h3>Preenchimento labial</h3>
+          <p>Contorno, hidratação e volume dos lábios, na medida combinada com você.</p>
+          <a href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20preenchimento%20labial." target="_blank" rel="noopener">Tirar uma dúvida</a>
+        </article>
+        <article class="card">
+          <h3>Harmonização facial</h3>
+          <p>Conjunto de procedimentos para equilibrar os traços, definido caso a caso.</p>
+          <a href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20harmoniza%C3%A7%C3%A3o%20facial." target="_blank" rel="noopener">Tirar uma dúvida</a>
+        </article>
+        <article class="card">
+          <h3>Perfiloplastia</h3>
+          <p>Harmonização do perfil do rosto, como lábios e queixo, definida na avaliação.</p>
+          <a href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20perfiloplastia." target="_blank" rel="noopener">Tirar uma dúvida</a>
+        </article>
+      </div>
+      <p class="aviso">Informações de caráter educativo. A indicação e os resultados variam de pessoa para pessoa e dependem de avaliação profissional.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="kicker">Como funciona</div>
+      <h2>Do primeiro contato ao cuidado contínuo</h2>
+      <ol class="passos">
+        <li><h3>Avaliação</h3><p>Conversamos sobre a sua queixa, o seu histórico e o que você espera.</p></li>
+        <li><h3>Plano de tratamento</h3><p>Você entende as opções, as etapas e os cuidados antes de decidir.</p></li>
+        <li><h3>Tratamento e retorno</h3><p>Os procedimentos são realizados e acompanhados nos retornos.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="localizacao">
+    <div class="wrap local">
+      <div>
+        <div class="kicker">Localização</div>
+        <h2>Onde estamos</h2>
+        <address class="endereco">R. Iososuke Okaue, 764<br>Jardim Helian · São Paulo/SP<br>CEP 08265-150</address>
+        <p class="ref">Em frente à Igreja Lírio.</p>
+        <div class="actions">
+          <a class="btn btn-cafe" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Iososuke%20Okaue%2C%20764%20-%20Jardim%20Helian%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2008265-150" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          <a class="btn btn-linha" href="https://waze.com/ul?q=R.%20Iososuke%20Okaue%2C%20764%20-%20Jardim%20Helian%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2008265-150&amp;navigate=yes" target="_blank" rel="noopener">Ir com o Waze</a>
+        </div>
+      </div>
+      <div class="mapa-box">
+        <iframe class="mapa" title="Mapa do consultório" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=R.%20Iososuke%20Okaue%2C%20764%20-%20Jardim%20Helian%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2008265-150&amp;output=embed"></iframe>
+        <figure class="ref-foto" hidden>
+          <img src="img/igreja.jpg" alt="Fachada da Igreja Lírio, em frente ao consultório">
+          <figcaption>Igreja Lírio · estamos em frente</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="wrap">
+      <div class="kicker">Contato</div>
+      <h2>Vamos cuidar do seu sorriso?</h2>
+      <p class="lead">Fale pelo WhatsApp para agendar a sua avaliação.</p>
+      <p class="fone">(11) 95469-7362</p>
+      <div class="actions">
+        <a class="btn btn-cafe" href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
+        <a class="btn btn-linha" href="https://www.instagram.com/dra.ayanebasilio/" target="_blank" rel="noopener">Instagram @dra.ayanebasilio</a>
+      </div>
+      <img class="qr" src="img/qr-whatsapp.png" width="190" height="190" alt="QR code para conversar no WhatsApp">
+      <p class="qr-txt">Aponte a câmera do celular para conversar no WhatsApp</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo-completo.png" alt="">
+    <p>Dra. Ayane Basilio Alecrim · Cirurgiã-dentista · CROSP 169559</p>
+    <p>R. Iososuke Okaue, 764 · Jardim Helian · São Paulo/SP</p>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/5511954697362?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3 21l1.5-5.4A8.5 8.5 0 1 1 21 12z"/></svg>
+</a>
+
+<script>
+  // foto que ainda não existe vira um quadro com o nome do arquivo esperado
+  document.querySelectorAll(".foto img").forEach((i) => {
+    const vazia = () => i.parentElement.classList.add("vazia");
+    if (i.complete && !i.naturalWidth) vazia(); else i.addEventListener("error", vazia);
+  });
+  const ref = document.querySelector(".ref-foto"), foto = ref.querySelector("img");
+  const mostrar = () => { if (foto.naturalWidth) ref.hidden = false; };
+  foto.addEventListener("load", mostrar); if (foto.complete) mostrar();
+  const btn = document.querySelector(".menu-btn");
+  const menu = document.getElementById("menu");
+  const set = (open) => { menu.classList.toggle("open", open); btn.setAttribute("aria-expanded", String(open)); };
+  btn.addEventListener("click", () => set(!menu.classList.contains("open")));
+  menu.addEventListener("click", (e) => { if (e.target.closest("a")) set(false); });
+</script>
+</body>
+</html>
